@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-gold: #F7C03E;
+    --color-deep-brown: #433515;
+    --color-dark-brown: #6F4217;
+    --color-muted-brown: #7D5E2B;
+    --color-terracotta: #AF6427;
+    --color-warm-clay: #B77E3F;
+    --color-warm-sand: #D09D5B;
+    --color-light-beige: #E6D5A8;
+    --color-soft-gold-beige: #F2D095;
+    --color-cream: #FAEED7;
+    --color-bg: #FEFEFD;
+  }
+
+  body {
+    background-color: #FEFEFD;
+    color: #433515;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Subtle Indian Craft Parchment and Block Print Patterns */
+.bg-parchment {
+  background-color: #FFFDF8;
+  background-image: radial-gradient(#D09D5B 0.65px, transparent 0.65px), radial-gradient(#F7C03E 0.65px, #FFFDF8 0.65px);
+  background-size: 26px 26px;
+  background-position: 0 0, 13px 13px;
+  background-opacity: 0.04;
+}
+
+.bg-craft-grain {
+  background-color: #FAEED7;
+  background-image: radial-gradient(#7D5E2B 0.5px, transparent 0.5px);
+  background-size: 16px 16px;
+}
+
+/* Traditional Jharokha Arch Cutouts */
+.arch-top {
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+}
+
+.arch-card {
+  border-radius: 28px 28px 16px 16px;
+  border-top: 3px solid #F7C03E;
+}
+
+/* Subtle Indian Textile Borders */
+.border-ethnic-pattern {
+  border-image: repeating-linear-gradient(45deg, #AF6427, #AF6427 10px, #F7C03E 10px, #F7C03E 20px, #433515 20px, #433515 30px) 20;
+}
+
+/* Custom Scrollbar in Warm Heritage Tones */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAEED7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D09D5B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #AF6427;
+}
+
+/* Micro-animations */
+@keyframes pulse-gentle {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(175, 100, 39, 0.4);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 0 12px rgba(175, 100, 39, 0);
+  }
+}
+
+.animate-pulse-gentle {
+  animation: pulse-gentle 2.2s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, rgba(254, 254, 253, 0) 0%, rgba(247, 192, 62, 0.25) 50%, rgba(254, 254, 253, 0) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
